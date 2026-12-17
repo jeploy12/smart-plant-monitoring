@@ -1,0 +1,20 @@
+
+FILE(GLOB_RECURSE app_sources
+    "${CMAKE_SOURCE_DIR}/src/*.c"
+)
+
+idf_component_register(
+    SRCS ${app_sources}
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_wifi
+        esp_event
+        esp_netif
+        nvs_flash
+        driver
+        esp_adc
+        esp_rom
+        esp_http_client
+        esp-tls
+        mbedtls
+)
