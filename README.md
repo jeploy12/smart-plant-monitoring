@@ -9,6 +9,7 @@ The project integrates a DHT11 temperature and humidity sensor and a soil moistu
 The main objective of the project is to develop a monitoring system that can help users observe plant conditions and receive alerts when the soil moisture level indicates that watering may be necessary.
 
 2.1 General System Design
+
 The Smart Plant Monitoring System uses an ESP32 as its main processing unit. It receives information from the connected sensors, processes the collected data, and determines whether a notification should be sent.
 The system follows this general process:
 The sensors collect plant-related information.
