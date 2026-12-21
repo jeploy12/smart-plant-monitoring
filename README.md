@@ -7,7 +7,6 @@ The Smart Plant Monitoring System is an Internet of Things (IoT)-based project d
 The project integrates a DHT11 temperature and humidity sensor and a soil moisture sensor. The ESP32 processes the sensor readings and communicates with notification services through a Wi-Fi connection. These services include Telegram, Discord, ntfy, and Gmail through IFTTT.
 
 The main objective of the project is to develop a monitoring system that can help users observe plant conditions and receive alerts when the soil moisture level indicates that watering may be necessary.
-DESIGN AND TESTING
 
 2.1 General System Design
 The Smart Plant Monitoring System uses an ESP32 as its main processing unit. It receives information from the connected sensors, processes the collected data, and determines whether a notification should be sent.
