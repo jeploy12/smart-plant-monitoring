@@ -2,8 +2,10 @@ SMART PLANT MONITORING SYSTEM USING ESP32
 
 
 INTRODUCTION
+
 The Smart Plant Monitoring System is an Internet of Things (IoT)-based project designed to monitor plant conditions using an ESP32 microcontroller. The system uses sensors to collect environmental and soil-related information and provides notifications when attention is needed.
 The project integrates a DHT11 temperature and humidity sensor and a soil moisture sensor. The ESP32 processes the sensor readings and communicates with notification services through a Wi-Fi connection. These services include Telegram, Discord, ntfy, and Gmail through IFTTT.
+
 The main objective of the project is to develop a monitoring system that can help users observe plant conditions and receive alerts when the soil moisture level indicates that watering may be necessary.
 DESIGN AND TESTING
 
@@ -102,19 +104,13 @@ The ADC is used to obtain the analog value from the soil moisture sensor. The pr
 Notification Task
 The notification task handles queued alert messages and sends them through the available notification modules.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7fb40e1f-d403-4f48-91d4-c7e471247030" />
-
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/356595ad-bc4f-495b-a23d-d7fbd2db782c" />
-
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c549de37-5ee7-4bcf-832b-aaadc69025a8" />
-
-
 3.3 System Diagrams
 
 Figure 1. System Architecture Diagram
 ESP32 receives data from the DHT11 and soil moisture sensor, processes the information, and communicates with the notification services through Wi-Fi.
 
 Figure 2. Hardware Connection Diagram
+( INSERT HERE) 
 
 Figure 3. Software Flowchart
 The flowchart should illustrate system initialization, Wi-Fi connection, sensor reading, dry-soil checking, notification queue processing, and repeated monitoring.
