@@ -1,8 +1,8 @@
-SMART PLANT MONITORING SYSTEM USING ESP32
+SMART PLANT MONITORING SYSTEM USING ESP32 
    
 
 INTRODUCTION 
-
+ 
 The Smart Plant Monitoring System is an Internet of Things (IoT)-based project designed to monitor plant conditions using an ESP32 microcontroller. The system uses sensors to collect environmental and soil-related information and provides notifications when attention is needed.
 The project integrates a DHT11 temperature and humidity sensor and a soil moisture sensor. The ESP32 processes the sensor readings and communicates with notification services through a Wi-Fi connection. These services include Telegram, Discord, ntfy, and Gmail through IFTTT.
 
@@ -11,9 +11,9 @@ The main objective of the project is to develop a monitoring system that can hel
 2.1 General System Design
 
 The Smart Plant Monitoring System uses an ESP32 as its main processing unit. It receives information from the connected sensors, processes the collected data, and determines whether a notification should be sent.
-The system follows this general process:
+The system follows this general process: 
 The sensors collect plant-related information.
-The ESP32 reads and processes the sensor values.
+The ESP32 reads and processes the sensor values.  
 The program checks the soil moisture condition.
 When the soil is detected as dry, an alert message is prepared.
 The ESP32 connects to the internet through Wi-Fi.
