@@ -135,7 +135,7 @@ Observed Result
 
 NTFY The ntfy and Gmail through IFTTT services returned successful HTTP responses during the recorded tests.
 HTTP Status 200 – Successful
-Gmail through IFTTT HTTP Status 200 – Successful
+Gmail through IFTTT HTTP Status 200 – Successful 
 Telegram Bot created and Chat ID configured; successful message delivery.
 
 
@@ -148,4 +148,5 @@ Several issues were observed during system testing.
 The system demonstrated that the ESP32 could execute the monitoring program, perform repeated sensor-reading attempts, and communicate successfully with selected notification.
 
 Conclusion
+
 The Smart Plant Monitoring System using ESP32 successfully demonstrated plant condition monitoring through the DHT11 temperature and humidity sensor and soil moisture sensor. The system was able to collect sensor readings and provide notifications when dry soil conditions were detected. The notification features were successfully integrated with Telegram, ntfy, and IFTTT, allowing users to receive alerts through these platforms.
