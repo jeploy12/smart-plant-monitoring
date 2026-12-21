@@ -81,6 +81,7 @@ Record errors and identify the parts requiring improvement.
 
 
 DOCUMENTATION
+
 3.1 Program Structure
 
 The software is divided into separate source and header files to organize the system functions.
@@ -92,6 +93,7 @@ Notification Modules
 The Telegram, ntfy, and IFTTT modules handle communication with their respective notification services.
 
 3.2 Important Program Functions
+
 Wi-Fi Initialization
 The Wi-Fi initialization function configures the ESP32 as a station and connects it to the configured wireless network.
 Sensor Initialization
