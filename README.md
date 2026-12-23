@@ -113,7 +113,8 @@ Figure 1. System Architecture Diagram
 ESP32 receives data from the DHT11 and soil moisture sensor, processes the information, and communicates with the notification services through Wi-Fi.
 
 Figure 2. Hardware Connection Diagram
-( INSERT HERE) 
+<img width="2048" height="1536" alt="PRELIMS" src="https://github.com/user-attachments/assets/bf2930fb-1d90-42d4-ab06-8a9672cb48ac" />
+ 
 
 Figure 3. Software Flowchart
 The flowchart should illustrate system initialization, Wi-Fi connection, sensor reading, dry-soil checking, notification queue processing, and repeated monitoring.
